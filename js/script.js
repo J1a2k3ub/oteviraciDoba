@@ -160,4 +160,10 @@ document.addEventListener('DOMContentLoaded', () => {
     gallery.addEventListener('touchmove', (e) => move(e.touches[0].pageX), { passive: false });
     gallery.addEventListener('touchend', end, { passive: true });
   };
+
+  // Initialize galleries on page load
+  const homeGallery = document.getElementById('homeGallery');
+  if (homeGallery) {
+    initGallery('homeGallery');
+  }
 });
